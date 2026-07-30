@@ -15,3 +15,18 @@ let user ={
 let apon = JSON.stringify(user);
 console.log(apon); //{"name":"shishir","age":23,"gender":"male"}
 
+//JavaScript Object এবং JSON-এর পার্থক্য
+
+//javascript object
+let user ={
+    name:"shishir",
+    age:23,
+    gender:"male"
+};
+//json
+let user ='{
+    "name":"shishir",
+    "age":23,
+    "gender":"male"
+}'
+
