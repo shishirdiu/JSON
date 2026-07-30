@@ -47,5 +47,37 @@ console.log(students[1].mark);
 
 students.forEach(shishir=>console.log(shishir.name));
 
+//
+let students = [
+  { id: 1, name: "Shishir", mark: 85 },
+  { id: 2, name: "Apon", mark: 45 },
+  { id: 3, name: "Rahim", mark: 70 }
+];
+
+console.log(students[0].mark);
+
+students[1].mark=65;
+console.log(students[1].mark);
+
+delete students[0].name;
+console.log(students);
+//delete in array of object
+
+let students = [
+  { id: 1, name: "Shishir", mark: 85 },
+  { id: 2, name: "Apon", mark: 45 },
+  { id: 3, name: "Rahim", mark: 70 }
+];
+
+let shishir = students.filter(st=> st.id !==2);
+console.log(shishir); 
+
+output:
+//[
+  { id: 1, name: 'Shishir', mark: 85 },
+  { id: 3, name: 'Rahim', mark: 70 }
+]//
+
+
 
 
